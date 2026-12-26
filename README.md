@@ -7,7 +7,7 @@ Installers for **CADXR Companion**, the free desktop program that sends your CAD
 | | Needs |
 |---|---|
 | Mac | Apple silicon (M1 or newer), macOS 12 or newer: [download 0.3.23](https://github.com/suavi-yildirim/cadxr-downloads/releases/download/v0.3.23/CADXR-Companion-mac.zip) |
-| Windows | Windows 10 or 11, 64-bit: [download 0.3.21](https://github.com/suavi-yildirim/cadxr-downloads/releases/download/v0.3.21/CADXR-Companion-Setup.exe) |
+| Windows | Windows 10 or 11, 64-bit: [download 0.3.23](https://github.com/suavi-yildirim/cadxr-downloads/releases/download/v0.3.23/CADXR-Companion-Setup.exe) |
 
 You also need the CADXR app on the headset. It is not in the Meta Horizon Store yet.
 
